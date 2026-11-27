@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.example.com/</loc></url>
+  <url><loc>https://www.example.com/about</loc></url>
+  <url><loc>https://www.example.com/services</loc></url>
+  <url><loc>https://www.example.com/services/recurring-cleaning</loc></url>
+  <url><loc>https://www.example.com/services/deep-cleaning</loc></url>
+  <url><loc>https://www.example.com/services/move-in-move-out-cleaning</loc></url>
+  <url><loc>https://www.example.com/services/commercial-cleaning</loc></url>
+  <url><loc>https://www.example.com/reviews</loc></url>
+  <url><loc>https://www.example.com/faq</loc></url>
+  <url><loc>https://www.example.com/get-a-quote</loc></url>
+  <url><loc>https://www.example.com/contact</loc></url>
+  <url><loc>https://www.example.com/areas</loc></url>
+  <url><loc>https://www.example.com/areas/westlake-oh</loc></url>
+  <url><loc>https://www.example.com/areas/avon-oh</loc></url>
+  <url><loc>https://www.example.com/areas/cleveland-oh</loc></url>
+  <url><loc>https://www.example.com/areas/aurora-oh</loc></url>
+  <url><loc>https://www.example.com/areas/akron-oh</loc></url>
+  <url><loc>https://www.example.com/areas/barberton-oh</loc></url>
+</urlset>
